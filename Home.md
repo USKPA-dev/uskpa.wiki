@@ -15,3 +15,10 @@ Admins manage
 * When a user is associated to a licensee organization they can
    * Modify any certificate associated to that licensee
    * Remove users associated to that licensee
+
+# Certificate states
+* Assigned
+* Prepared
+* Shipped
+* Delivered
+* Void
