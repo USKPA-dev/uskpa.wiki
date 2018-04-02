@@ -5,11 +5,13 @@ Admins manage
 * Users (including assigning roles)
 * Licensee organizations
 * Certificates
+   * Assign
+   * Modify
 ## Auditor
 * An auditor has full read acccess to all certificates and licensee organizations 
 * They cannot, however, change any information that they view
 ## Licensee Organization
 * A user can be associated to a licensee organization
 * When a user is associated to a licensee organization they can
-   * Manipulate any certificate associated to that licensee
-   * Manage users associated to that licensee
+   * Modify any certificate associated to that licensee
+   * Remove users associated to that licensee
