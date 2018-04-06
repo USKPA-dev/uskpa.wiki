@@ -1,9 +1,9 @@
-h1 Background
+# Background
 This page discusses what needs to be captured / associated to certificates.
 
-h1 Certificate Fields
+# Certificate Fields
 
-h2 Visible certificate fields
+## Visible certificate fields
 
 | Field|Type|Notes|
 | ------------- | ------------- | ----- |
@@ -21,7 +21,7 @@ h2 Visible certificate fields
 |Ultimate Consignee Address|String|Allow selection from address book|
 |[Harmonized Commodity Code](https://www.foreign-trade.com/reference/hscode.htm)|Decimal|Should always contain `7102` (diamond)|
 
-h2 Associated fields
+## Associated fields
 
 | Field|Type|Action|Notes|
 | ------------- | ------------- | ----- |----|
